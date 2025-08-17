@@ -1,0 +1,46 @@
+body {
+      background: linear-gradient(to right, #83a4d4, #b6fbff);
+      min-height: 100vh;
+    }
+
+    .form-container {
+      background-color: #ffffffdd;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    .form-control:focus {
+      box-shadow: 0 0 5px #007bff;
+      border-color: #007bff;
+    }
+
+    .table-container {
+      background-color: #ffffffdd;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    textarea {
+      resize: none;
+    }
+
+    .btn-dark {
+      transition: 0.3s ease;
+    }
+
+    .btn-dark:hover {
+      background-color: #343a40cc;
+      transform: scale(1.02);
+    }
+
+    h2 {
+      color: #343a40;
+      font-weight: bold;
+    }
+
+    table th {
+      background-color: #007bff !important;
+      color: white;
+    }
